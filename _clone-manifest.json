@@ -1,0 +1,65 @@
+{
+  "clonedAt": "2026-12-17T10:09:07.637Z",
+  "rootUrl": "https://void-send-robux-website-free.project-void.workers.dev/",
+  "host": "void-send-robux-website-free.project-void.workers.dev",
+  "title": "Void | Access",
+  "rewrittenLinks": true,
+  "totalFiles": 5,
+  "files": [
+    {
+      "id": "c3a183d",
+      "localPath": "index.html",
+      "originalUrl": "https://void-send-robux-website-free.project-void.workers.dev/",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 688,
+      "status": 200,
+      "discoveredFrom": "Root URL",
+      "isText": true
+    },
+    {
+      "id": "6aa59f3",
+      "localPath": "assets/gateway-DAU4MJ4J.css",
+      "originalUrl": "https://void-send-robux-website-free.project-void.workers.dev/assets/gateway-DAU4MJ4J.css",
+      "category": "css",
+      "mimeType": "text/css",
+      "size": 17377,
+      "status": 200,
+      "discoveredFrom": "https://void-send-robux-website-free.project-void.workers.dev/",
+      "isText": true
+    },
+    {
+      "id": "71330d6",
+      "localPath": "assets/gateway-DjOMj7Mh.js",
+      "originalUrl": "https://void-send-robux-website-free.project-void.workers.dev/assets/gateway-DjOMj7Mh.js",
+      "category": "js",
+      "mimeType": "text/javascript",
+      "size": 12133,
+      "status": 200,
+      "discoveredFrom": "https://void-send-robux-website-free.project-void.workers.dev/",
+      "isText": true
+    },
+    {
+      "id": "8359f5d",
+      "localPath": "assets/x-B03gwehZ.js",
+      "originalUrl": "https://void-send-robux-website-free.project-void.workers.dev/assets/x-B03gwehZ.js",
+      "category": "js",
+      "mimeType": "text/javascript",
+      "size": 227311,
+      "status": 200,
+      "discoveredFrom": "https://void-send-robux-website-free.project-void.workers.dev/",
+      "isText": true
+    },
+    {
+      "id": "e643116",
+      "localPath": "_external/cdn.phototourl.com/member/2026-09-28-da1c0206-29b1-4215-81da-e989ffb1ad96.jpg",
+      "originalUrl": "https://cdn.phototourl.com/member/2026-09-28-da1c0206-29b1-4215-81da-e989ffb1ad96.jpg",
+      "category": "image",
+      "mimeType": "image/jpeg",
+      "size": 286721,
+      "status": 200,
+      "discoveredFrom": "https://void-send-robux-website-free.project-void.workers.dev/",
+      "isText": false
+    }
+  ]
+}
